@@ -68,7 +68,7 @@ Bilgisayarda tek başlatıcı varsa AnuPacks onu kendisi seçer. Birden fazlası
 
 ## Güncelleme ve kaldırma
 
-Bir paketin yeni sürümü çıkınca düğmede **Güncelle** yazar; yalnız değişen dosyalar iner. AnuPacks'in kendi güncellemesi de uygulamanın içinden kurulur.
+Bir paketin yeni sürümü çıkınca düğmede **Güncelle** yazar; yalnız değişen dosyalar iner. AnuPacks'in kendi yeni sürümü arka planda iner. Hazır olunca logonun solunda sarı bir ok çıkar; basınca kurulur ve uygulama yeniden açılır. Basılmazsa uygulama kapanınca kurulur.
 
 Kaldırmak için Windows'ta **Ayarlar > Uygulamalar > Yüklü uygulamalar** listesinden AnuPacks seçilir. Kurulan paketler başlatıcıda kalır.
 
