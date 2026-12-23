@@ -99,7 +99,7 @@ Açık bir başlatıcı yeni profili görmez ve kapanırken kaydı ezebilir. Anu
 <details>
 <summary>Bir dosya bozuldu, ne yapılmalı?</summary>
 <br>
-<b>Ayarlar</b> sekmesinde paketin yanındaki <b>Onar</b> düğmesi eksik ve bozuk dosyaları yeniden indirir.
+Sağ üstteki <b>Ayarlar</b> simgesine basınca paketin yanındaki <b>Onar</b> düğmesi çıkar; eksik ve bozuk dosyaları yeniden indirir.
 </details>
 
 ## Hata bildirimi
