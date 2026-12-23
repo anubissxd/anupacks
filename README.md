@@ -22,6 +22,7 @@ AnuPacks, Anubis sunucularının Minecraft mod paketlerini kurar ve güncel tuta
 - [Sistem gereksinimleri](#sistem-gereksinimleri)
 - [Discord durumu](#discord-durumu)
 - [Güncelleme ve kaldırma](#güncelleme-ve-kaldırma)
+- [Kullanım Koşulları](#kullanım-koşulları)
 - [Dosyalar nereden iner](#dosyalar-nereden-iner)
 - [Sık sorulan sorular](#sık-sorulan-sorular)
 - [Hata bildirimi](#hata-bildirimi)
@@ -76,6 +77,10 @@ Bakılan veya kurulan paket Discord profilinde görünür: "Cobblemon paketine b
 Bir paketin yeni sürümü çıkınca düğmede **Güncelle** yazar; yalnız değişen dosyalar iner. AnuPacks'in kendi yeni sürümü arka planda iner. Hazır olunca logonun solunda sarı bir ok çıkar; basınca kurulur ve uygulama yeniden açılır. Basılmazsa uygulama kapanınca kurulur.
 
 Kaldırmak için Windows'ta **Ayarlar > Uygulamalar > Yüklü uygulamalar** listesinden AnuPacks seçilir. Kurulan paketler başlatıcıda kalır.
+
+## Kullanım Koşulları
+
+İlk açılışta gösterilir ve kabul edilmesi istenir. Sonradan **Ayarlar > Kullanım Koşulları** ile okunabilir. Gizlilik bilgisi de bu metindedir.
 
 ## Dosyalar nereden iner
 
