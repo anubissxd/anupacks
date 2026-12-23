@@ -20,6 +20,7 @@ AnuPacks, Anubis sunucularının Minecraft mod paketlerini kurar ve güncel tuta
 - [Kurulum](#kurulum)
 - [Desteklenen başlatıcılar](#desteklenen-başlatıcılar)
 - [Sistem gereksinimleri](#sistem-gereksinimleri)
+- [Discord durumu](#discord-durumu)
 - [Güncelleme ve kaldırma](#güncelleme-ve-kaldırma)
 - [Dosyalar nereden iner](#dosyalar-nereden-iner)
 - [Sık sorulan sorular](#sık-sorulan-sorular)
@@ -65,6 +66,10 @@ Bilgisayarda tek başlatıcı varsa AnuPacks onu kendisi seçer. Birden fazlası
 | Bellek | Modlu paketler için en az 16 GB önerilir |
 | Disk alanı | Paket başına yaklaşık 2 GB |
 | Ek bileşen | Microsoft Edge WebView2. Eksikse AnuPacks, Microsoft'un indirme sayfasını açar |
+
+## Discord durumu
+
+Bakılan veya kurulan paket Discord profilinde görünür: "Cobblemon paketine bakıyor", "Medieval Fantasy paketini kuruyor". **Ayarlar > Discord durumu** ile kapatılır.
 
 ## Güncelleme ve kaldırma
 
