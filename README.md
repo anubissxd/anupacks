@@ -20,6 +20,7 @@ AnuPacks, Anubis sunucularının Minecraft mod paketlerini kurar ve güncel tuta
 - [Kurulum](#kurulum)
 - [Desteklenen başlatıcılar](#desteklenen-başlatıcılar)
 - [Sistem gereksinimleri](#sistem-gereksinimleri)
+- [Saatin yanındaki simge](#saatin-yanındaki-simge)
 - [Discord durumu](#discord-durumu)
 - [Güncelleme ve kaldırma](#güncelleme-ve-kaldırma)
 - [Kullanım Koşulları](#kullanım-koşulları)
@@ -68,13 +69,17 @@ Bilgisayarda tek başlatıcı varsa AnuPacks onu kendisi seçer. Birden fazlası
 | Disk alanı | Paket başına yaklaşık 2 GB |
 | Ek bileşen | Microsoft Edge WebView2. Eksikse AnuPacks, Microsoft'un indirme sayfasını açar |
 
+## Saatin yanındaki simge
+
+Pencere kapatılınca AnuPacks kapanmaz, saatin yanındaki simgeye iner; süren kurulum devam eder ve bitince bildirim çıkar. **Oyna**'dan sonra da pencere simgeye iner. TLauncher'da sürümü oyuncu seçtiği için pencere açık kalır. Simgeye tıklayınca **AnuPacks'i aç** ve **AnuPacks'ten çık** seçenekleri gelir, çift tıklayınca pencere açılır. İki davranış da **Ayarlar**'dan kapatılabilir.
+
 ## Discord durumu
 
 Bakılan veya kurulan paket Discord profilinde görünür: "Cobblemon paketine bakıyor", "Medieval Fantasy paketini kuruyor". **Ayarlar > Discord durumu** ile kapatılır.
 
 ## Güncelleme ve kaldırma
 
-Bir paketin yeni sürümü çıkınca düğmede **Güncelle** yazar; yalnız değişen dosyalar iner. AnuPacks'in kendi yeni sürümü arka planda iner. Hazır olunca logonun solunda sarı bir ok çıkar; basınca kurulur ve uygulama yeniden açılır. Basılmazsa uygulama kapanınca kurulur.
+Bir paketin yeni sürümü çıkınca düğmede **Güncelle** yazar; yalnız değişen dosyalar iner. AnuPacks'in kendi yeni sürümü arka planda iner. Hazır olunca logonun solunda sarı bir ok çıkar; basınca kurulur ve uygulama yeniden açılır. Basılmazsa uygulama kapanınca ya da simgeye inince kurulur.
 
 Kaldırmak için Windows'ta **Ayarlar > Uygulamalar > Yüklü uygulamalar** listesinden AnuPacks seçilir. Kurulan paketler başlatıcıda kalır.
 
