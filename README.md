@@ -81,7 +81,7 @@ Bakılan veya kurulan paket Discord profilinde görünür: "Cobblemon paketine b
 
 Bir paketin yeni sürümü çıkınca düğmede **Güncelle** yazar; yalnız değişen dosyalar iner. AnuPacks'in kendi yeni sürümü arka planda iner. Hazır olunca logonun solunda sarı bir ok çıkar; basınca kurulur ve uygulama yeniden açılır. Basılmazsa uygulama kapanınca ya da simgeye inince kurulur.
 
-Kaldırmak için Windows'ta **Ayarlar > Uygulamalar > Yüklü uygulamalar** listesinden AnuPacks seçilir. Kurulan paketler başlatıcıda kalır.
+Kaldırmak için Windows'ta **Ayarlar > Uygulamalar > Yüklü uygulamalar** listesinden AnuPacks seçilir. Kurulan paketler başlatıcıda kalır; onlar AnuPacks'te **Oyna**'nın yanındaki **Kaldır** düğmesiyle kaldırılır. Dünyalar ve ekran görüntüleri istenirse saklanır, paket yeniden kurulunca yerlerine döner.
 
 ## Kullanım Koşulları
 
@@ -114,7 +114,7 @@ Açık bir başlatıcı yeni profili görmez ve kapanırken kaydı ezebilir. Anu
 <details>
 <summary>Bir dosya bozuldu, ne yapılmalı?</summary>
 <br>
-Sağ üstteki <b>Ayarlar</b> simgesine basınca paketin yanındaki <b>Onar</b> düğmesi çıkar; eksik ve bozuk dosyaları yeniden indirir.
+Paketler sayfasında, <b>Oyna</b> düğmesinin yanındaki <b>Onar</b> düğmesine bas; eksik ve bozuk dosyaları yeniden indirir.
 </details>
 
 ## Hata bildirimi
