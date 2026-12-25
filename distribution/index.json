@@ -48,7 +48,8 @@
     "config/paxi/",
     "config/anubis-options.txt"
    ],
-   "options_file": "config/anubis-options.txt"
+   "options_file": "config/anubis-options.txt",
+   "intro_url": "https://raw.githubusercontent.com/anubissxd/anupacks/cc6e876f08ef41611ea51f3699c4564d73984e50/distribution/cobblemon/tanitim.json"
   }
  ]
 }
