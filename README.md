@@ -20,8 +20,7 @@ AnuPacks, Anubis sunucularının Minecraft mod paketlerini kurar ve güncel tuta
 - [Kurulum](#kurulum)
 - [Desteklenen başlatıcılar](#desteklenen-başlatıcılar)
 - [Sistem gereksinimleri](#sistem-gereksinimleri)
-- [Saatin yanındaki simge](#saatin-yanındaki-simge)
-- [Discord durumu](#discord-durumu)
+- [Pencereyi kapatma](#pencereyi-kapatma)
 - [Güncelleme ve kaldırma](#güncelleme-ve-kaldırma)
 - [Kullanım Koşulları](#kullanım-koşulları)
 - [Dosyalar nereden iner](#dosyalar-nereden-iner)
@@ -69,17 +68,15 @@ Bilgisayarda tek başlatıcı varsa AnuPacks onu kendisi seçer. Birden fazlası
 | Disk alanı | Paket başına yaklaşık 2 GB |
 | Ek bileşen | Microsoft Edge WebView2. Eksikse AnuPacks, Microsoft'un indirme sayfasını açar |
 
-## Saatin yanındaki simge
+## Pencereyi kapatma
 
-Pencere kapatılınca AnuPacks kapanmaz, saatin yanındaki simgeye iner; süren kurulum devam eder ve bitince bildirim çıkar. **Oyna**'dan sonra da pencere simgeye iner. TLauncher'da sürümü oyuncu seçtiği için pencere açık kalır. Simgeye tıklayınca **AnuPacks'i aç** ve **AnuPacks'ten çık** seçenekleri gelir, çift tıklayınca pencere açılır. İki davranış da **Ayarlar**'dan kapatılabilir.
+Pencere kapatılınca AnuPacks tamamen kapanır, arka planda çalışmaz. Kurulum sürüyorsa önce sorulur; durdurulan kurulum sonraki açılışta kaldığı yerden devam eder. Kurulum sürerken pencere küçültülebilir, bitince görev çubuğunda yanar.
 
-## Discord durumu
-
-Bakılan veya kurulan paket Discord profilinde görünür: "Cobblemon paketine bakıyor", "Medieval Fantasy paketini kuruyor". **Ayarlar > Discord durumu** ile kapatılır.
+**Oyna**'dan sonra pencere küçülür. TLauncher'da sürümü oyuncu seçtiği için pencere açık kalır. Bu davranış **Ayarlar**'dan kapatılabilir.
 
 ## Güncelleme ve kaldırma
 
-Bir paketin yeni sürümü çıkınca düğmede **Güncelle** yazar; yalnız değişen dosyalar iner. AnuPacks'in kendi yeni sürümü arka planda iner. Hazır olunca logonun solunda sarı bir ok çıkar; basınca kurulur ve uygulama yeniden açılır. Basılmazsa uygulama kapanınca ya da simgeye inince kurulur.
+Bir paketin yeni sürümü çıkınca düğmede **Güncelle** yazar; yalnız değişen dosyalar iner. AnuPacks'in kendi yeni sürümü arka planda iner. Hazır olunca logonun solunda sarı bir ok çıkar; basınca kurulur ve uygulama yeniden açılır. Basılmazsa uygulama kapanınca kurulur.
 
 Kaldırmak için Windows'ta **Ayarlar > Uygulamalar > Yüklü uygulamalar** listesinden AnuPacks seçilir. Kurulan paketler başlatıcıda kalır; onlar AnuPacks'te **Oyna**'nın yanındaki **Kaldır** düğmesiyle kaldırılır. Dünyalar ve ekran görüntüleri istenirse saklanır, paket yeniden kurulunca yerlerine döner.
 
