@@ -35,7 +35,7 @@ AnuPacks, Anubis sunucularının Minecraft mod paketlerini kurar ve güncel tuta
 | Medieval Fantasy | 1.20.1, Forge | 308 | Yaklaşık 1,1 GB |
 | Cobblemon | 1.21.1, NeoForge | 233 | Yaklaşık 0,8 GB |
 
-Her paketin yama notları uygulamanın **Yama Notları** sekmesindedir.
+Paket kartının köşesindeki iki düğme, paketin tanıtımını ve yama notlarını açar.
 
 ## Kurulum
 
