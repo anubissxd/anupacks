@@ -1,0 +1,29 @@
+{
+ "text": "Pokémon'larını yakalayıp yetiştirdiğin bir hayatta kalma paketi. Dünya normal Minecraft gibi kuruluyor; Pokémon'lar dışarıda geziyor, yakaladıkların savaşta da işte de yanında.",
+ "sections": [
+  {
+   "title": "Savaş",
+   "text": "Dünyada gezen eğitmenler ve salonlar var. Kendini denemek istersen Battle Tower'a çık, arkadaşlarınla Raid Den'lere gir. Mega evrim de pakette."
+  },
+  {
+   "title": "Üreme ve koleksiyon",
+   "text": "Pokémon'larını çiftleştirip yumurta alabilirsin. Pokédex'e ek olarak görev kitabı var, sıradaki işi oradan görürsün."
+  },
+  {
+   "title": "Çalışan Pokémon'lar",
+   "text": "Otlağa bıraktığın Pokémon'lar tarlanı ve madenini işler. Rock, Ground ve Steel türleri maden çıkarır, nadiren elmas da bulur."
+  },
+  {
+   "title": "Makineler",
+   "text": "Create, Mekanism ve Applied Energistics 2 birlikte geliyor. Mutfak için Farmer's Delight, eşyaların için Sophisticated çantaları ve sandıkları var."
+  },
+  {
+   "title": "Dünya",
+   "text": "Arazi Terralith ile değişiyor, mevsimler dönüyor. Efsanevi Pokémon'ların kendi yapıları var. Waystone'larla yolculuk edersin, harita ekranda durur."
+  },
+  {
+   "title": "Görüntü",
+   "text": "Distant Horizons uzaktaki araziyi de gösterir. Shader desteği hazır. Türkçe kaynak paketi açık gelir."
+  }
+ ]
+}
