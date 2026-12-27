@@ -25,7 +25,7 @@ AnuPacks, Anubis sunucularının Minecraft mod paketlerini kurar ve güncel tuta
 - [Kullanım Koşulları](#kullanım-koşulları)
 - [Dosyalar nereden iner](#dosyalar-nereden-iner)
 - [Sık sorulan sorular](#sık-sorulan-sorular)
-- [Hata bildirimi](#hata-bildirimi)
+- [Hata ve öneri](#hata-ve-öneri)
 
 ## Paketler
 
@@ -114,9 +114,9 @@ Açık bir başlatıcı yeni profili görmez ve kapanırken kaydı ezebilir. Anu
 Paketler sayfasında, <b>Oyna</b> düğmesinin yanındaki <b>Onar</b> düğmesine bas; eksik ve bozuk dosyaları yeniden indirir.
 </details>
 
-## Hata bildirimi
+## Hata ve öneri
 
-Hatalar ve öneriler [Issues](https://github.com/anubissxd/anupacks/issues) sayfasından iletilir. Bildirimde AnuPacks'in sürümü, paketin adı ve sorunun hangi adımda çıktığı yazılmalıdır.
+Hatalar uygulamadaki **Ayarlar > Hata bildir**, öneriler **Ayarlar > Öneri gönder** bölümünden gönderilir. Hesap gerekmez, istenirse ekran görüntüsü eklenir. Hata düzelince ya da öneri eklenince AnuPacks haber verir. GitHub'daki Issues sayfası kapalıdır.
 
 ---
 
