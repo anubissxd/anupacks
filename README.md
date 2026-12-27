@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/v/release/anubissxd/anupacks?label=s%C3%BCr%C3%BCm&labelColor=141112&color=e9ad2f" alt="Son sürüm">
-  <img src="https://img.shields.io/badge/Windows-11-e9ad2f?labelColor=141112" alt="Windows 11">
-  <img src="https://img.shields.io/badge/dil-T%C3%BCrk%C3%A7e-e9ad2f?labelColor=141112" alt="Dil: Türkçe">
+  <img src="tanitim/surum.svg" alt="Son sürüm">
+  <img src="tanitim/windows.svg" alt="Windows 11">
+  <img src="tanitim/dil.svg" alt="Dil: Türkçe">
 </p>
 
 AnuPacks, Anubis sunucularının Minecraft mod paketlerini kurar ve güncel tutar. Paket seçilir, **Kur** düğmesine basılır; kurulum bitince aynı düğme **Oyna** olur. Profil, Forge veya NeoForge, Java, modlar ve ayarlar kendiliğinden hazırlanır.
